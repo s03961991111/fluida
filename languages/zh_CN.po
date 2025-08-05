@@ -1,0 +1,2554 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Fluida\n"
+"POT-Creation-Date: 2016-12-15 15:24+0800\n"
+"PO-Revision-Date: 2021-06-18 09:14+0000\n"
+"Last-Translator: 礼品邦\n"
+"Language-Team: 简体中文\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-WPHeader: style.css\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"Report-Msgid-Bugs-To: \n"
+"X-Loco-Version: 2.5.2; wp-5.7.2"
+
+# 未找到
+#: 404.php:14 includes/core.php:254
+msgid "Not Found"
+msgstr "未找到"
+
+# 抱歉，但您请求的页面无法找到，也许搜索会有所帮助
+#: 404.php:15
+msgid ""
+"Apologies, but the page you requested could not be found. Perhaps searching "
+"will help."
+msgstr "抱歉，但您请求的页面无法找到，也许搜索会有所帮助"
+
+#: admin/main.php:56
+msgid "Fluida Theme"
+msgstr "IT中关村汉化主题"
+
+#: admin/main.php:67 cryout/admin-functions.php:19
+msgid "Sorry, but you do not have sufficient permissions to access this page."
+msgstr "很抱歉，您没有足够的权限访问此网页。"
+
+#: admin/main.php:76
+msgid "Fluida settings loaded successfully."
+msgstr "主题设置已成功加载。"
+
+#: admin/main.php:84
+msgid "Fluida settings have been reset successfully."
+msgstr "主题设置已成功重置。"
+
+#: admin/main.php:98
+msgid "Fluida Homepage"
+msgstr "主题主页"
+
+#: admin/main.php:99
+msgid "Theme Support"
+msgstr "主题支持"
+
+#: admin/main.php:117
+msgid "Customize Fluida"
+msgstr "自定义"
+
+#: admin/main.php:149
+msgid "Settings Management"
+msgstr "设置管理"
+
+#: admin/main.php:153
+msgid "Save Theme Settings"
+msgstr "保存主题设置"
+
+#: admin/main.php:156
+msgid "Load Theme Settings"
+msgstr "加载主题设置"
+
+#: admin/main.php:161
+msgid "Reset to Defaults"
+msgstr "重置为默认值"
+
+#: admin/main.php:166
+msgid ""
+"Copy-paste all the information below to a file of your choosing and save it "
+"to a safe location."
+msgstr "将以下所有信息复制粘贴到您选择的文件中，并将其保存到安全的位置。"
+
+#: admin/main.php:167
+msgid ""
+"Paste your previously saved settings in the field below and press the Load "
+"button.<br><u>All your current settings will be overwritten!</u>"
+msgstr "将以前保存的设置粘贴到下面的字段，然后按加载按钮。<br> <u>您当前的所有设置将被覆盖！</ u>"
+
+#: admin/main.php:180
+msgid "Theme Updates"
+msgstr "主题更新"
+
+#: admin/main.php:189
+msgid "Reset Fluida Settings to Defaults?"
+msgstr "将主题设置重置为默认值？"
+
+#: admin/options.php:63
+msgid "About"
+msgstr "关于"
+
+#: admin/options.php:64
+msgid "Got a question? Need help?"
+msgstr "有问题？ 需要帮助？"
+
+#: admin/options.php:71
+msgid "Read the Docs"
+msgstr "阅读文档"
+
+#: admin/options.php:77
+msgid "Browse the Forum"
+msgstr "浏览论坛"
+
+#: admin/options.php:83
+msgid "Priority Support"
+msgstr "优先级支持"
+
+#: admin/options.php:88
+msgid "Rating"
+msgstr "评分"
+
+#: admin/options.php:89
+#, fuzzy, php-format
+msgid "Rate %s on WordPress.org"
+msgstr "利率 %s WordPress.org"
+
+#: admin/options.php:90
+msgid ""
+"If you like the theme, rate it. If you hate the theme, rate it as well. Let "
+"us know how we can make it better."
+msgstr "如果你喜欢的主题，评价它。 如果你讨厌的主题，也评价它。 让我们知道如何让它更好。"
+
+#: admin/options.php:94 admin/options.php:95
+msgid "Manage Theme Settings"
+msgstr "管理主题设置"
+
+#: admin/options.php:96
+msgid ""
+"Theme settings can be saved, loaded or reset from the theme's about page."
+msgstr "主题设置可以保存，加载或从主题的关于页面重置。"
+
+#: admin/options.php:103
+msgid "Background"
+msgstr "背景"
+
+#: admin/options.php:104
+msgid "Background Settings."
+msgstr "背景设置"
+
+#: admin/options.php:111 admin/options.php:442
+msgid "Header Image"
+msgstr "标题图像"
+
+#: admin/options.php:112
+msgid "Header Image Settings."
+msgstr "标题图像设置"
+
+#: admin/options.php:119 admin/options.php:138
+msgid "Site Identity"
+msgstr "网站标识"
+
+#: admin/options.php:139 admin/options.php:414
+msgid "Landing Page"
+msgstr "登陆页面"
+
+#: admin/options.php:140
+msgid "General"
+msgstr "一般"
+
+#: admin/options.php:141
+msgid "Post Information"
+msgstr "发布信息"
+
+#: admin/options.php:142
+msgid "Typography"
+msgstr "排版"
+
+#: admin/options.php:151
+msgid "Layout"
+msgstr "布局"
+
+#: admin/options.php:153 admin/options.php:1582
+msgid "Header"
+msgstr "标题"
+
+#: admin/options.php:155
+msgid "Settings"
+msgstr "设置"
+
+#: admin/options.php:156 admin/options.php:440
+msgid "Slider"
+msgstr "滑块"
+
+#: admin/options.php:157
+msgid "Featured Icon Blocks"
+msgstr "特色图像"
+
+#: admin/options.php:158
+msgid "Featured Boxes Top"
+msgstr "特色箱子顶部"
+
+#: admin/options.php:159
+msgid "Featured Boxes Bottom"
+msgstr "特色箱子底部"
+
+#: admin/options.php:160
+msgid "Text Areas"
+msgstr "文本区域"
+
+#: admin/options.php:162 admin/options.php:785
+msgid "General Font"
+msgstr "一般字体"
+
+#: admin/options.php:163
+msgid "Header Fonts"
+msgstr "标题字体"
+
+#: admin/options.php:164
+msgid "Widget Fonts"
+msgstr "小部件字体"
+
+#: admin/options.php:165
+msgid "Content Fonts"
+msgstr "内容字体"
+
+#: admin/options.php:166
+msgid "Formatting"
+msgstr "格式化"
+
+#: admin/options.php:168
+msgid "Structure"
+msgstr "结构体"
+
+#: admin/options.php:169
+msgid "Colors"
+msgstr "颜色"
+
+#: admin/options.php:170
+msgid "Decorations"
+msgstr "装饰品"
+
+#: admin/options.php:171
+msgid "Post Images"
+msgstr "发布图片"
+
+#: admin/options.php:172
+msgid "Search Box Locations"
+msgstr "搜索框位置"
+
+#: admin/options.php:173 includes/setup.php:59
+msgid "Social Icons"
+msgstr "社会图标"
+
+#: admin/options.php:175
+msgid "Featured Image"
+msgstr "精选图片"
+
+#: admin/options.php:176
+msgid "Meta Information"
+msgstr "元信息"
+
+#: admin/options.php:177
+msgid "Excerpts"
+msgstr "摘录"
+
+#: admin/options.php:178
+msgid "Comments"
+msgstr "注释"
+
+#: admin/options.php:180
+msgid "Home Page"
+msgstr "主页"
+
+#: admin/options.php:181
+msgid "Sticky Posts"
+msgstr "粘帖"
+
+#: admin/options.php:182
+msgid "Archive and Category Pages"
+msgstr "存档和类别页"
+
+#: admin/options.php:183
+msgid "Post Excerpt Length "
+msgstr "后摘录长度"
+
+#: admin/options.php:184
+msgid "Excerpt suffix"
+msgstr "摘录后缀"
+
+#: admin/options.php:185
+msgid "Continue reading link text "
+msgstr "继续阅读链接文本"
+
+#: admin/options.php:187
+#, fuzzy
+msgid "Miscellaneous"
+msgstr "杂项"
+
+#: admin/options.php:206
+msgid "Main Layout"
+msgstr "主布局"
+
+#: admin/options.php:209
+msgid "One column (no sidebars)"
+msgstr "一列（无侧边栏）"
+
+#: admin/options.php:213
+msgid "Two columns, sidebar on the right"
+msgstr "两列，右边的边栏"
+
+#: admin/options.php:217
+msgid "Two columns, sidebar on the left"
+msgstr "两列，边栏在左边"
+
+#: admin/options.php:221
+msgid "Three columns, sidebars on the right"
+msgstr "三列，右边的侧边栏"
+
+#: admin/options.php:225
+msgid "Three columns, sidebars on the left"
+msgstr "三列，左边的侧边栏"
+
+#: admin/options.php:229
+msgid "Three columns, one sidebar on each side"
+msgstr "三列，每边一个边栏"
+
+#: admin/options.php:233
+msgid ""
+"Defines the general site layout.<br>This can be overridden for individual "
+"pages."
+msgstr "定义一般网站布局。<br>这可以针对单个网页覆盖。"
+
+#: admin/options.php:240
+msgid "Select the maximum width (in pixels) of your site."
+msgstr "选择您的网站的最大宽度（以像素为单位）"
+
+#: admin/options.php:254
+msgid "Theme alignment"
+msgstr "主题对齐"
+
+#: admin/options.php:256
+msgid "Left contained"
+msgstr "左包含"
+
+#: admin/options.php:256 admin/options.php:353 admin/options.php:406
+#: admin/options.php:997
+msgid "Left"
+msgstr "剩下"
+
+#: admin/options.php:256
+msgid "Center (default)"
+msgstr "中心（默认）"
+
+#: admin/options.php:256
+msgid "Center contained"
+msgstr "中心包含"
+
+#: admin/options.php:257
+msgid "Control how the entire theme content is aligned in the browser"
+msgstr "控制整个主题内容在浏览器中的对齐方式"
+
+#: admin/options.php:265
+msgid "Width (in pixels) of the left sidebar."
+msgstr "左侧栏的宽度（以像素为单位）"
+
+#: admin/options.php:272
+msgid "Width (in pixels) of the right sidebar."
+msgstr "右侧栏的宽度（以像素为单位）"
+
+#: admin/options.php:278
+msgid "Magazine Layout"
+msgstr "杂志布局"
+
+#: admin/options.php:281
+msgid "One column"
+msgstr "一列"
+
+#: admin/options.php:285
+msgid "Two columns"
+msgstr "两列"
+
+#: admin/options.php:289
+msgid "Three columns"
+msgstr "三列"
+
+#: admin/options.php:293
+msgid "This layout applies to post lists and will arrange posts in columns."
+msgstr "此布局适用于帖子列表，并以列形式排列帖子"
+
+#: admin/options.php:298
+msgid "Margin top"
+msgstr "保证金"
+
+#: admin/options.php:299
+msgid ""
+"Set the margin (in pixels) between the content and the menu/header image. It "
+"can be set to 0 if you want the content area and menu to join. (Negative "
+"values are also accepted for a nice effect.)"
+msgstr "设置内容和菜单/标题图像之间的边距（以像素为单位）。 如果您想要内容区域和菜单加入，可以将其设置为0。 （负值也被接受为一个好的效果"
+
+#: admin/options.php:304
+msgid "Site left/right padding"
+msgstr "站点左/右填充"
+
+#: admin/options.php:305
+msgid "Set the left/right padding (in pixels) on the site middle area."
+msgstr "在网站中间区域设置左/右填充（以像素为单位）"
+
+#: admin/options.php:310
+msgid "Post/page left/right padding"
+msgstr "发布/页面左/右填充"
+
+#: admin/options.php:312
+msgid ""
+"Set the left/right padding (in percent) for each page/post/content element."
+msgstr "为每个page / post / content元素设置左/右填充（百分比）"
+
+#: admin/options.php:318
+msgid "Footer Widgets Columns"
+msgstr "页脚窗口小部件列"
+
+#: admin/options.php:321
+msgid "Set the number of footer widgets to display per row."
+msgstr "设置每行显示的页脚窗口小部件的数量"
+
+#: admin/options.php:327 admin/options.php:997
+msgid "Default"
+msgstr "默认"
+
+#: admin/options.php:327 admin/options.php:353 admin/options.php:406
+#: admin/options.php:997
+msgid "Center"
+msgstr "居中"
+
+#: admin/options.php:328
+msgid "Footer Widgets Alignment"
+msgstr "页脚小部件对齐"
+
+#: admin/options.php:329
+msgid "Activate to center align footer widgets."
+msgstr "激活以居中对齐页脚窗口小部件"
+
+#: admin/options.php:338
+msgid "Header/Menu Height"
+msgstr "标题/菜单高度"
+
+#: admin/options.php:339
+msgid "Select the menu/title height (in pixels)."
+msgstr "选择菜单/标题高度（以像素为单位）"
+
+#: admin/options.php:345
+msgid "Normal"
+msgstr "正常"
+
+#: admin/options.php:345
+msgid "Fixed"
+msgstr "固定"
+
+#: admin/options.php:346
+msgid "Menu Style"
+msgstr "菜单样式"
+
+#: admin/options.php:347
+msgid "Select the menu appearance style."
+msgstr "选择菜单外观样式"
+
+#: admin/options.php:353 admin/options.php:406 admin/options.php:997
+msgid "Right"
+msgstr "对"
+
+#: admin/options.php:354
+msgid "Menu Layout"
+msgstr "菜单布局"
+
+#: admin/options.php:355
+msgid "Select the main menu's layout"
+msgstr "选择主菜单布局"
+
+#: admin/options.php:362
+msgid "Header Image Height"
+msgstr "标题图像高度"
+
+#: admin/options.php:363
+msgid ""
+"Select the header image height (in pixels). After changing this setting you "
+"will need to re-set your header image (if you've used a cropped image before)"
+" and recreate your featured images if you've enabled the featured image as "
+"header image option (under Featured Image)."
+msgstr ""
+"选择标题图片高度（以像素为单位）。 "
+"更改此设置后，您需要重新设置标题图片（如果您之前使用过裁剪图片），如果您已将精选图片作为标题图片选项（在精选图片下）启用，则重新创建精选图片"
+
+#: admin/options.php:369 admin/options.php:1307
+msgid "Cropped"
+msgstr "裁剪"
+
+#: admin/options.php:369 admin/options.php:1307
+msgid "Responsive"
+msgstr "反应"
+
+#: admin/options.php:370
+msgid "Header image responsiveness"
+msgstr "标题图像响应性"
+
+#: admin/options.php:371
+msgid ""
+"Select how your header image looks and behaves.<br> A <strong>"
+"Responsive</strong> header image will scale depending on the viewed "
+"resolution, while a <strong>Cropped</strong> header image will always have "
+"the configured height."
+msgstr ""
+"<br> <strong>响应</ strong>标题图片将根据查看的分辨率进行缩放，而<strong>裁剪</ strong>"
+"标题图片将始终具有已配置的高度"
+
+#: admin/options.php:376
+msgid "Site Header Content"
+msgstr "网站标题内容"
+
+#: admin/options.php:378 admin/options.php:814
+msgid "Site Title"
+msgstr "网站标题"
+
+#: admin/options.php:378
+msgid "Logo"
+msgstr "Logo"
+
+#: admin/options.php:378
+msgid "Logo & Site Title"
+msgstr "Logo和网站标题"
+
+#: admin/options.php:378
+msgid "Empty"
+msgstr "空"
+
+#: admin/options.php:384
+msgid "Show Tagline"
+msgstr "显示标语"
+
+#: admin/options.php:390
+msgid "Logo Image"
+msgstr "logo图像"
+
+#: admin/options.php:391
+msgid "The logo will appear in the header."
+msgstr "徽标将显示在标题中。"
+
+#: admin/options.php:397
+msgid "Header Widget Width"
+msgstr "标题小部件宽度"
+
+#: admin/options.php:404
+msgid "Header Widget Alignment"
+msgstr "标题窗口小部件对齐"
+
+#: admin/options.php:407
+msgid ""
+"The header widget area will be displayed on top of the header image when set."
+msgstr "设置时，标题窗口小部件区域将显示在标题图像的顶部。"
+
+#: admin/options.php:416 admin/options.php:424 admin/options.php:1280
+#: admin/options.php:1288
+msgid "Enabled"
+msgstr "启用"
+
+#: admin/options.php:416
+msgid "Disabled (use WordPress homepage)"
+msgstr "禁用（使用WordPress主页）"
+
+#: admin/options.php:417
+msgid "Enable the theme's Landing Page homepage feature on your homepage."
+msgstr "在首页上启用主题背景页的首页功能。"
+
+#: admin/options.php:422
+msgid "Posts"
+msgstr "帖子"
+
+#: admin/options.php:424 admin/options.php:442 admin/options.php:682
+#: admin/options.php:683 admin/options.php:690 admin/options.php:691
+#: admin/options.php:698 admin/options.php:699 admin/options.php:706
+#: admin/options.php:707 admin/options.php:1046 admin/options.php:1280
+#: admin/options.php:1288
+msgid "Disabled"
+msgstr "禁用"
+
+#: admin/options.php:425
+msgid "Show or hide posts on the landing page."
+msgstr "在目标网页上显示或隐藏帖子。"
+
+#: admin/options.php:431
+msgid "More posts label"
+msgstr "更多帖子标签"
+
+#: admin/options.php:432
+msgid "Define the text used on the 'read more posts' button."
+msgstr "定义在“阅读更多帖子”按钮上使用的文本。"
+
+#: admin/options.php:442 admin/options.php:485
+msgid "Serious Slider"
+msgstr "严重的滑块"
+
+#: admin/options.php:442
+msgid "Use Shortcode"
+msgstr "使用短代码"
+
+#: admin/options.php:442
+msgid "Static Image"
+msgstr "静态图像"
+
+#: admin/options.php:443
+#, fuzzy, php-format
+msgid ""
+"Landing page slider functionality. To create an advanced slider, use our <a "
+"href='%s' target='_blank'>Serious Slider</a> plugin or any other slider "
+"plugin."
+msgstr ""
+"着陆页滑块功能。要创建高级滑块，请使用我们的 <a href='%s' target='_blank'>严重滑块</a> 插件或任何其他滑块插件。"
+
+#: admin/options.php:448
+msgid "Slider Image"
+msgstr "滑块图像"
+
+#: admin/options.php:449
+msgid "The default image can be replaced by setting a new static image."
+msgstr "可以通过设置新的静态图像来替换默认图像。"
+
+#: admin/options.php:455
+msgid "Slider Caption"
+msgstr "滑块字幕"
+
+#: admin/options.php:457
+msgid "Title"
+msgstr "标题"
+
+#: admin/options.php:465
+msgid "Text"
+msgstr "文本"
+
+#: admin/options.php:471
+msgid "Slider Link"
+msgstr "滑块链接"
+
+#: admin/options.php:478
+msgid "Shortcode"
+msgstr "短代码"
+
+#: admin/options.php:479
+msgid ""
+"Enter shortcode provided by slider plugin. The plugin will be responsible "
+"for the slider's appearance."
+msgstr "输入滑块插件提供的短代码。 插件将负责滑块的外观。"
+
+#: admin/options.php:487
+msgid " - Please install, activate or update Serious Slider plugin - "
+msgstr "- 请安装，激活或更新Serious Slider插件 - "
+
+#: admin/options.php:487
+msgid " - No sliders defined - "
+msgstr "- 未定义滑块 - "
+
+#: admin/options.php:488
+msgid ""
+"Select the desired slider from the list. Sliders can be administered in the "
+"dashboard."
+msgstr "从列表中选择所需滑块。 滑块可以在仪表板中进行管理。"
+
+#: admin/options.php:496 admin/options.php:592
+msgid "Section Title"
+msgstr "章节标题"
+
+#: admin/options.php:502 admin/options.php:598
+msgid "Section Description"
+msgstr "章节描述"
+
+#: admin/options.php:503
+msgid "Configure a title and description for this section."
+msgstr "配置此部分的标题和描述。"
+
+#: admin/options.php:508
+msgid "Block One"
+msgstr "第一块"
+
+#: admin/options.php:517 admin/options.php:518 admin/options.php:534
+#: admin/options.php:535 admin/options.php:551 admin/options.php:552
+#: admin/options.php:568 admin/options.php:569 admin/options.php:605
+#: admin/options.php:606
+msgid "- Disabled - "
+msgstr "翻译："
+
+#: admin/options.php:519 admin/options.php:536 admin/options.php:553
+#: admin/options.php:570
+msgid "Define the content and icon."
+msgstr "定义内容和图标。"
+
+#: admin/options.php:525
+msgid "Block Two"
+msgstr "块二"
+
+#: admin/options.php:542
+msgid "Block Three"
+msgstr "块三"
+
+#: admin/options.php:559
+msgid "Block Four"
+msgstr "块四"
+
+#: admin/options.php:575
+msgid "Blocks Content"
+msgstr "阻止内容"
+
+#: admin/options.php:577 admin/options.php:1236 admin/options.php:1252
+msgid "Excerpt"
+msgstr "摘抄"
+
+#: admin/options.php:577
+msgid "Full Content"
+msgstr "完整内容"
+
+#: admin/options.php:578
+msgid "Configure the length and appearance of the text."
+msgstr "配置文本的长度和外观。"
+
+#: admin/options.php:583
+msgid "Make icons clickable (linking to their respective pages)."
+msgstr "使图标可点击（链接到其各自的页面）。"
+
+#: admin/options.php:593
+msgid "Configure the title for this section."
+msgstr "配置此部分的标题。"
+
+#: admin/options.php:599
+msgid "Configure the description for this section."
+msgstr "配置此部分的描述。"
+
+#: admin/options.php:604
+msgid "Boxes Content"
+msgstr "盒内容"
+
+#: admin/options.php:605 admin/options.php:606
+msgid "All Categories"
+msgstr "所有类别"
+
+#: admin/options.php:607
+msgid "Select the category from which to create landing page boxes."
+msgstr "选择要从中创建目标网页框的类别。"
+
+#: admin/options.php:616
+msgid "Number of Boxes"
+msgstr "箱数"
+
+#: admin/options.php:617
+msgid "Configure the number of boxes to display on the landing page."
+msgstr "配置要在目标网页上显示的框数。"
+
+#: admin/options.php:622
+msgid "Boxes Per Row"
+msgstr "每行框"
+
+#: admin/options.php:624
+msgid "Number of boxes displayed per line."
+msgstr "每行显示的框数"
+
+#: admin/options.php:633
+msgid "Box Height"
+msgstr "盒高度"
+
+#: admin/options.php:634
+msgid ""
+"Configure the box image height (in pixels). The width is a percentage "
+"dependent on total site width and number of columns per row."
+msgstr "配置框图像高度（以像素为单位）。 宽度是取决于总网站宽度和每行的列数的百分比。"
+
+#: admin/options.php:639
+msgid "Box Layout"
+msgstr "框布局"
+
+#: admin/options.php:641
+msgid "Full width"
+msgstr "全屏宽度"
+
+#: admin/options.php:641
+msgid "Boxed (content width)"
+msgstr "盒装（内容宽度）"
+
+#: admin/options.php:642
+msgid "Choose the layout for the box section."
+msgstr "选择框部分的布局"
+
+#: admin/options.php:647
+msgid "Box Margins"
+msgstr "盒边距"
+
+#: admin/options.php:649
+msgid "Undivided"
+msgstr "未分割"
+
+#: admin/options.php:649
+msgid "Divided"
+msgstr "分为"
+
+#: admin/options.php:650
+msgid "Choose box arrangement between devided and undevided."
+msgstr "选择分割和未分割之间的框排列"
+
+#: admin/options.php:655
+msgid "Box Content"
+msgstr "框内容"
+
+#: admin/options.php:657
+msgid "Animated"
+msgstr "动画"
+
+#: admin/options.php:657
+msgid "Static"
+msgstr "静态的"
+
+#: admin/options.php:658
+msgid ""
+"Choose how the box content is shown. 'Animated' makes the content appear on "
+"hover while 'static' displays content beneath the image."
+msgstr "选择框内容的显示方式。 “动画”使内容显示在悬停，而“静态”显示内容下面的image.Static"
+
+#: admin/options.php:663
+msgid "Read More Button"
+msgstr "阅读更多按钮"
+
+#: admin/options.php:664
+msgid "Configure the 'Read More' link text."
+msgstr "配置“阅读更多”链接文本。"
+
+#: admin/options.php:673
+msgid "Content Length"
+msgstr "内容长度"
+
+#: admin/options.php:674
+msgid "Limit the text length (in words)."
+msgstr "限制文本长度（以字为单位）"
+
+#: admin/options.php:681
+msgid "Text Area 1"
+msgstr "文本区域1"
+
+#: admin/options.php:684
+msgid "This text area is displayed between the slider and the columns"
+msgstr "此文本区域显示在滑块和列之间"
+
+#: admin/options.php:689
+msgid "Text Area 2"
+msgstr "文本区域2"
+
+#: admin/options.php:692 admin/options.php:700
+msgid "This text area is displayed between the columns and the posts"
+msgstr "此文本区域显示在列和帖子之间"
+
+#: admin/options.php:697
+msgid "Text Area 3"
+msgstr "文本区域3"
+
+#: admin/options.php:705
+msgid "Text Area 4"
+msgstr "文本区域4"
+
+#: admin/options.php:708
+msgid ""
+"This text area is displayed below the posts list.<br><br>Page properties "
+"that will be used:<br>- page title as text title<br>- page content as text "
+"content<br>- page featured image as text area background image"
+msgstr ""
+"此文本区域显示在帖子列表下方。<br> <br>将使用的页面属性：<br> - 作为文本标题的页面标题<br> - 作为文本内容的页面内容<br> - "
+"将页面特征图像作为文本 区域背景图象"
+
+#: admin/options.php:717
+msgid "Site Background"
+msgstr "网站背景"
+
+#: admin/options.php:723
+msgid "Site Text"
+msgstr "网站文本"
+
+#: admin/options.php:729
+msgid "Content Background"
+msgstr "内容背景"
+
+#: admin/options.php:730
+msgid "Main content and primary sidebar"
+msgstr "主要内容和主要侧栏"
+
+#: admin/options.php:735
+msgid "Secondary Content Background"
+msgstr "二级内容背景"
+
+#: admin/options.php:736
+msgid "Secondary sidebar"
+msgstr "辅助侧栏"
+
+#: admin/options.php:741
+msgid "Header Background"
+msgstr "标题背"
+
+#: admin/options.php:747
+msgid "Menu Text"
+msgstr "菜单文本"
+
+#: admin/options.php:753
+msgid "Submenu Text"
+msgstr "子菜单文本"
+
+#: admin/options.php:759
+msgid "Footer Background"
+msgstr "页脚背景"
+
+#: admin/options.php:765
+msgid "Footer Text"
+msgstr "页脚文本"
+
+#: admin/options.php:771
+msgid "Primary Accent"
+msgstr "初级口音"
+
+#: admin/options.php:777
+#, fuzzy
+msgid "Secondary Accent"
+msgstr "次要口音"
+
+#: admin/options.php:794 admin/options.php:823 admin/options.php:852
+#: admin/options.php:881 admin/options.php:910 admin/options.php:939
+#: admin/options.php:968
+msgid "300 (ligher)"
+msgstr "300（较轻）"
+
+#: admin/options.php:794 admin/options.php:823 admin/options.php:852
+#: admin/options.php:881 admin/options.php:910 admin/options.php:939
+#: admin/options.php:968
+msgid "400 (normal)"
+msgstr "400（正常）"
+
+#: admin/options.php:794 admin/options.php:823 admin/options.php:852
+#: admin/options.php:881 admin/options.php:910 admin/options.php:939
+#: admin/options.php:968
+#, fuzzy
+msgid "700 (bold)"
+msgstr "700（粗体）"
+
+#: admin/options.php:794 admin/options.php:823 admin/options.php:852
+#: admin/options.php:881 admin/options.php:910 admin/options.php:939
+#: admin/options.php:968
+#, fuzzy
+msgid "800 (bolder)"
+msgstr "800 （更大胆）"
+
+#: admin/options.php:801
+msgid ""
+"Select the general font options for the the site. This will apply to all "
+"content that is not controlled by the rest of the font options."
+msgstr "选择网站的一般字体选项。 这将应用于不受其余字体选项控制的所有内容。"
+
+#: admin/options.php:807
+msgid ""
+"Insert a Google font name/identifier in the field above to override the "
+"selected built-in font.<br><br>When using Google Fonts for General Font make "
+"sure they also have multiple font weights and that you specify them all eg.: "
+"<em>Roboto:400,300,500,700</em><br><br> <strong>Additional Info:</strong><br>"
+"The fonts under the <em>Preferred Theme Fonts</em> category are recommended "
+"for this because they have all the font weights used throughout the theme."
+msgstr ""
+"在上面的字段中插入Google字体名称/标识符以覆盖所选的内置字体。<br> <br>"
+"将“字体”用于“一般字体”时，请确保它们还具有多个字体权重，并指定所有字体 <em> Roboto：400,300,500,700 </ em> <br>"
+" <br> <strong>其他信息</ strong>：<br>推荐使用<em>首选主题字体</ em>类别下的字体，因为它们 "
+"具有在整个主题中使用的所有字体权重。"
+
+#: admin/options.php:808 admin/options.php:837 admin/options.php:866
+#: admin/options.php:895 admin/options.php:924 admin/options.php:953
+#: admin/options.php:982
+msgid "or enter Google Font"
+msgstr "或输入Google字体"
+
+#: admin/options.php:836 admin/options.php:859 admin/options.php:894
+#: admin/options.php:923 admin/options.php:952 admin/options.php:981
+msgid ""
+"Insert a Google font name/identifier in the field above to override the "
+"selected font."
+msgstr "在上面的字段中插入Google字体名称/标识符以覆盖所选字体。"
+
+#: admin/options.php:843
+msgid "Main Menu"
+msgstr "主菜单"
+
+#: admin/options.php:872
+msgid "Widget Title"
+msgstr "小部件标题"
+
+#: admin/options.php:901
+msgid "Widget Content"
+msgstr "小部件内容"
+
+#: admin/options.php:930
+msgid "Post/Page Titles"
+msgstr "帖子/页面标题"
+
+#: admin/options.php:959
+msgid "Headings"
+msgstr "标题"
+
+#: admin/options.php:988
+msgid "General Line Height"
+msgstr "常规线高度"
+
+#: admin/options.php:990
+#, fuzzy
+msgid " "
+msgstr " "
+
+#: admin/options.php:995
+msgid "Content Text Alignment"
+msgstr "内容文本对齐"
+
+#: admin/options.php:997
+msgid "Justify"
+msgstr "对齐"
+
+#: admin/options.php:998
+msgid ""
+"This overwrites the text alignment in posts and pages. Leave 'Default' for "
+"browser default."
+msgstr "这将覆盖文章和页面中的文本对齐。 对于浏览器默认值，保留“默认值”。"
+
+#: admin/options.php:1003
+msgid "Content Paragraph Spacing"
+msgstr "内容段落间距"
+
+#: admin/options.php:1005
+msgid "Select the spacing between the paragraphs."
+msgstr "选择段落之间的间距"
+
+#: admin/options.php:1010
+msgid "Content Paragraph Indentation"
+msgstr "内容段落缩进"
+
+#: admin/options.php:1012
+msgid "Choose the indentation for your paragraphs."
+msgstr "选择段落的缩进。"
+
+#: admin/options.php:1020
+msgid "Breadcrumbs"
+msgstr "面包屑"
+
+#: admin/options.php:1022 admin/options.php:1030 admin/options.php:1332
+#: admin/options.php:1383 admin/options.php:1391 admin/options.php:1399
+#: admin/options.php:1407 admin/options.php:1415
+msgid "Enable"
+msgstr "启用"
+
+#: admin/options.php:1022 admin/options.php:1030 admin/options.php:1332
+#: admin/options.php:1383 admin/options.php:1391 admin/options.php:1399
+#: admin/options.php:1407 admin/options.php:1415
+msgid "Disable"
+msgstr "禁用"
+
+#: admin/options.php:1023
+msgid ""
+"Show breadcrumbs at the top of the content. Breadcrumbs are a form of "
+"navigation that keeps track of your location within the site."
+msgstr "在内容顶部显示面包屑。 面包屑是一种导航方式，可跟踪您在网站中的位置。"
+
+#: admin/options.php:1028
+msgid "Pagination"
+msgstr "分页"
+
+#: admin/options.php:1031
+msgid ""
+"Show numbered pagination. Where there is more than one page, instead of the "
+"bottom <em>Older Posts</em> and <em>Newer posts</em> links you will have a "
+"numbered pagination. "
+msgstr "显示编号分页。 如果有多个网页，而不是底部的<em>较旧的帖子</ em>和<em>较新的帖子</ em>链接，您将有一个编号的分页。"
+
+#: admin/options.php:1036
+msgid "Page/Category Titles"
+msgstr "页面/类别标题"
+
+#: admin/options.php:1038
+msgid "Always Visible"
+msgstr "始终可见"
+
+#: admin/options.php:1038
+msgid "Hide on Pages"
+msgstr "在页面上隐藏"
+
+#: admin/options.php:1038
+msgid "Hide on Categories"
+msgstr "在类别上隐藏"
+
+#: admin/options.php:1038
+msgid "Always Hidden"
+msgstr "总是隐藏"
+
+#: admin/options.php:1039
+msgid "Control the visibility of titles on pages, categories and/or archives."
+msgstr "控制页面，类别和/或存档上标题的可见性。"
+
+#: admin/options.php:1044
+msgid "Back to Top Button"
+msgstr "返回页首按钮"
+
+#: admin/options.php:1046
+msgid "Bottom of page"
+msgstr "页面底部"
+
+#: admin/options.php:1046
+msgid "In footer"
+msgstr "在页脚"
+
+#: admin/options.php:1047
+msgid "Control where the \"Back to Top\" button appears."
+msgstr "控制“返回顶部”按钮的显示位置。"
+
+#: admin/options.php:1052
+msgid "Tables Style"
+msgstr "Tables Style"
+
+#: admin/options.php:1054
+msgid "No border"
+msgstr "无边框"
+
+#: admin/options.php:1054
+msgid "Clean"
+msgstr "清洁"
+
+#: admin/options.php:1054
+msgid "Stripped"
+msgstr "剥离"
+
+#: admin/options.php:1054
+#, fuzzy
+msgid "Bordered"
+msgstr "接壤"
+
+#: admin/options.php:1055
+#, fuzzy
+msgid "Control tables borders appearance."
+msgstr "控制表边界外观。"
+
+#: admin/options.php:1060
+#, fuzzy
+msgid "Tags Cloud Appearance"
+msgstr "标记云外观"
+
+#: admin/options.php:1062
+#, fuzzy
+msgid "Size Emphasis"
+msgstr "尺寸强调"
+
+#: admin/options.php:1062
+#, fuzzy
+msgid "Uniform Boxes"
+msgstr "统一框"
+
+#: admin/options.php:1063
+#, fuzzy
+msgid "Control tags cloud appearance."
+msgstr "控制标记云外观。"
+
+#: admin/options.php:1068
+#, fuzzy
+msgid "Custom Footer Text"
+msgstr "自定义脚文本"
+
+#: admin/options.php:1069
+#, fuzzy
+msgid ""
+"Insert custom text or basic HTML code that will appear in your footer. <br />"
+" You can use HTML to insert links, images and special characters."
+msgstr "插入将显示在脚部的自定义文本或基本 HTML 代码。 <br /> 您可以使用HTML插入链接、图像和特殊字符。"
+
+#: admin/options.php:1077
+#, fuzzy
+msgid "Border"
+msgstr "边境"
+
+#: admin/options.php:1083
+#, fuzzy
+msgid "Shadow"
+msgstr "影子"
+
+#: admin/options.php:1089
+#, fuzzy
+msgid "Rounded Corners"
+msgstr "圆角"
+
+#: admin/options.php:1090
+#, fuzzy
+msgid "These decorations apply to certain theme elements."
+msgstr "这些装饰适用于某些主题元素。"
+
+#: admin/options.php:1095
+#, fuzzy
+msgid "Article Animation on Scroll"
+msgstr "滚动上的文章动画"
+
+#: admin/options.php:1097
+#, fuzzy
+msgid "None"
+msgstr "没有"
+
+#: admin/options.php:1097
+#, fuzzy
+msgid "Fade"
+msgstr "褪色"
+
+#: admin/options.php:1097
+#, fuzzy
+msgid "Scroll"
+msgstr "滚动"
+
+#: admin/options.php:1097
+#, fuzzy
+msgid "Grow"
+msgstr "成长"
+
+#: admin/options.php:1098
+#, fuzzy
+msgid ""
+"Choose how to animate the articles when they become visible while scrolling "
+"the page."
+msgstr "选择如何在文章在滚动页面时显示它们时为它们动画。"
+
+#: admin/options.php:1106
+#, fuzzy
+msgid "Add Search to Main Menu"
+msgstr "将搜索添加到主菜单"
+
+#: admin/options.php:1112
+#, fuzzy
+msgid "Add Search to Footer Menu"
+msgstr "将搜索添加到脚部菜单"
+
+#: admin/options.php:1121
+#, fuzzy
+msgid "Post Images Style"
+msgstr "发布图像样式"
+
+#: admin/options.php:1124
+#, fuzzy
+msgid "No Styling"
+msgstr "无造型"
+
+#: admin/options.php:1128
+#, fuzzy
+msgid "Style 1"
+msgstr "样式 1"
+
+#: admin/options.php:1132
+#, fuzzy
+msgid "Style 2"
+msgstr "样式 2"
+
+#: admin/options.php:1136
+#, fuzzy
+msgid "Style 3"
+msgstr "样式 3"
+
+#: admin/options.php:1140
+#, fuzzy
+msgid "Style 4"
+msgstr "样式 4"
+
+#: admin/options.php:1144
+#, fuzzy
+msgid "Style 5"
+msgstr "样式 5"
+
+#: admin/options.php:1148
+#, fuzzy
+msgid ""
+"Define the border style for your images. Applies to captionless images in "
+"posts and pages."
+msgstr "为您的图像定义边框样式。适用于帖子和页面中的无标题图像。"
+
+#: admin/options.php:1153
+#, fuzzy
+msgid "Post Captions Style"
+msgstr "后字幕样式"
+
+#: admin/options.php:1155
+#, fuzzy
+msgid "Plain"
+msgstr "平原"
+
+#: admin/options.php:1155
+#, fuzzy
+msgid "With Border"
+msgstr "带边框"
+
+#: admin/options.php:1155
+#, fuzzy
+msgid "With Background"
+msgstr "具有背景"
+
+#: admin/options.php:1156
+#, fuzzy
+msgid ""
+"Define the caption style for your images. Applies to images that have "
+"captions. "
+msgstr "定义图像的标题样式。适用于具有标题的图像。"
+
+#: admin/options.php:1165
+#, fuzzy
+msgid "Display Author"
+msgstr "显示作者"
+
+#: admin/options.php:1171
+#, fuzzy
+msgid "Display Date"
+msgstr "显示日期"
+
+#: admin/options.php:1177
+#, fuzzy
+msgid "Display Time"
+msgstr "显示时间"
+
+#: admin/options.php:1183
+#, fuzzy
+msgid "Display Category"
+msgstr "显示类别"
+
+#: admin/options.php:1189
+#, fuzzy
+msgid "Display Tags"
+msgstr "显示标签"
+
+#: admin/options.php:1195
+#, fuzzy
+msgid "Display Comments"
+msgstr "显示注释"
+
+#: admin/options.php:1196
+#, fuzzy
+msgid "Choose the meta information you want to show on posts."
+msgstr "选择要在帖子上显示的元信息。"
+
+#: admin/options.php:1202
+#, fuzzy
+msgid "Comments Closed Text"
+msgstr "评论关闭文本"
+
+#: admin/options.php:1204
+#, fuzzy
+msgid "Show"
+msgstr "显示"
+
+#: admin/options.php:1204
+#, fuzzy
+msgid "Hide in posts"
+msgstr "隐藏在帖子中"
+
+#: admin/options.php:1204
+#, fuzzy
+msgid "Hide in pages"
+msgstr "隐藏在页面中"
+
+#: admin/options.php:1204
+#, fuzzy
+msgid "Hide everywhere"
+msgstr "藏在任何地方"
+
+#: admin/options.php:1205
+#, fuzzy
+msgid ""
+"Controls the <b>Comments are closed</b> text normally visible on pages and "
+"posts with comments disabled."
+msgstr "控制<b>通信是封闭的</b>文本通常可见的页面和帖子与评论禁用。"
+
+#: admin/options.php:1210
+#, fuzzy
+msgid "Comment Date Format"
+msgstr "评论日期格式"
+
+#: admin/options.php:1212
+#, fuzzy
+msgid "Date Published"
+msgstr "发布日期"
+
+#: admin/options.php:1212
+#, fuzzy
+msgid "Time difference"
+msgstr "时差"
+
+#: admin/options.php:1213
+#, fuzzy
+msgid ""
+"Controls the comments' meta date format. While choosing <strong>Date "
+"Published</strong> shows the date when the comment was posted,\n"
+"\t\t\t\t\t<strong>Time difference</strong> shows the time that has passed "
+"since the comment was posted (ex.: <u>1 hour ago</u>, <u>5 mins ago</u>, <u>"
+"2 days ago</u>)."
+msgstr ""
+"控制注释的元日期格式。在选择<strong>日期已发布</strong>显示发表评论的日期时，\n"
+"\t\t\t\t\t<strong>时差</strong>显示自评论发布以来的时间（前：1小时前<u></u>，5分钟前<u></u>，<u>"
+"2天前</u>）。"
+
+#: admin/options.php:1219
+#, fuzzy
+msgid "Comment Field Label"
+msgstr "评论字段标签"
+
+#: admin/options.php:1221
+#, fuzzy
+msgid "Placeholders"
+msgstr "占位符"
+
+#: admin/options.php:1221
+#, fuzzy
+msgid "Labels"
+msgstr "标签"
+
+#: admin/options.php:1222
+#, fuzzy
+msgid ""
+"Controls the comment form field labels appearance. Change to labels for "
+"better compatibility with comment-related plugins."
+msgstr "控制评论形式字段标签外观。更改标签，以便更好地与评论相关插件兼容。"
+
+#: admin/options.php:1227
+#, fuzzy
+msgid "Comment form width"
+msgstr "注释形式宽度"
+
+#: admin/options.php:1228
+#, fuzzy
+msgid ""
+"In pixels. Sets the maximum width for the comment form. Entering 0 as the "
+"value makes the comment form full width."
+msgstr "以像素表示。为注释表单设置最大宽度。输入0作为值使注释形式全宽。"
+
+#: admin/options.php:1234
+#, fuzzy
+msgid "Posts on Homepage"
+msgstr "主页上的帖子"
+
+#: admin/options.php:1236 admin/options.php:1244 admin/options.php:1252
+#, fuzzy
+msgid "Full Post"
+msgstr "全邮"
+
+#: admin/options.php:1237
+#, fuzzy
+msgid ""
+"Controls posts appearance on homepage. Only applies to standard posts; other "
+"post formats (aside, image, chat, quote etc.) have their specific formatting."
+msgstr "控制主页上的帖子外观。仅适用于标准职位：其他帖子格式（除了图像、聊天、报价等）具有其特定格式。"
+
+#: admin/options.php:1242
+#, fuzzy
+msgid "Sticky Posts on Homepage"
+msgstr "主页上的粘性帖子"
+
+#: admin/options.php:1244
+#, fuzzy
+msgid "Inherit"
+msgstr "继承"
+
+#: admin/options.php:1245
+#, fuzzy
+msgid "Controls sticky posts appearance on the homepage."
+msgstr "控制主页上出现的粘性帖子。"
+
+#: admin/options.php:1250
+#, fuzzy
+msgid "Posts in Categories/Archives"
+msgstr "类别/档案中的帖子"
+
+#: admin/options.php:1253
+#, fuzzy
+msgid ""
+"Controls posts appearance in archive, category and search pages. Only "
+"applies to standard posts."
+msgstr "控制存档、类别和搜索页面中的帖子外观。仅适用于标准职位。"
+
+#: admin/options.php:1258
+#, fuzzy
+msgid "Excerpt Length"
+msgstr "摘录长度"
+
+#: admin/options.php:1259
+#, fuzzy
+msgid ""
+"The number of words for excerpts. When excerpts are used posts are truncated "
+"to the number of words and a <i>Continue reading</i> link is appended "
+"linking to the full post page."
+msgstr "摘录的单词数。当使用摘录时，帖子会截断为单词数，并附有<i>继续阅读</i>链接将链接到完整帖子页面。"
+
+#: admin/options.php:1264
+#, fuzzy
+msgid "Excerpt Suffix"
+msgstr "摘录后缀"
+
+#: admin/options.php:1265
+#, fuzzy
+msgid ""
+"Defines the three dots '[...]' that are appended automatically to excerpts."
+msgstr "定义自动附加到摘录中的三个点\"[...]\"。"
+
+#: admin/options.php:1270
+#, fuzzy
+msgid "Continue Reading Link"
+msgstr "继续阅读链接"
+
+#: admin/options.php:1271
+#, fuzzy
+msgid "Defines the 'Continue Reading' link text appended to post excerpts."
+msgstr "定义附在摘录中的\"继续阅读\"链接文本。"
+
+#: admin/options.php:1278
+#, fuzzy
+msgid "Featured Images"
+msgstr "特色图片"
+
+#: admin/options.php:1286
+#, fuzzy
+msgid "Auto Select Images From Posts Content"
+msgstr "从帖子内容自动选择图像"
+
+#: admin/options.php:1289
+#, fuzzy
+msgid ""
+"Show the first image that you inserted in a post as a thumbnail. If there is "
+"a Featured Image selected for that post, it will have priority."
+msgstr "显示您作为缩略图插入帖子中的第一个图像。如果该帖子选择了\"特色图像\"，则具有优先级。"
+
+#: admin/options.php:1300
+#, fuzzy
+msgid "Featured Image Height"
+msgstr "特色图像高度"
+
+#: admin/options.php:1301
+#, fuzzy
+msgid ""
+"In pixels. The width is not configurable as it is site-width and layout "
+"dependent.<br><u style='color: #990000;'>Remember to regenerate your "
+"thumbnails after changing this value</u>"
+msgstr ""
+"以像素表示。宽度无法配置，因为它取决于站点宽度和布局。<br><u style='color: #990000;'>"
+"请记住，在更改此值后重新生成缩略图</u>"
+
+#: admin/options.php:1308
+#, fuzzy
+msgid "Featured Image Responsiveness"
+msgstr "特色图像响应性"
+
+#: admin/options.php:1309
+#, fuzzy
+msgid ""
+"Select how your featured image looks and behaves.<br>A <strong>"
+"Responsive</strong> featured image will scale depending on the viewed "
+"resolution, while a <strong>Cropped</strong> featured image will always have "
+"the configured height."
+msgstr ""
+"选择您的特色图像的外观和行为。<br>响应<strong></strong>特色图像将根据查看的分辨率进行缩放，而<strong>"
+"Cropped</strong>特色图像始终具有配置高度。"
+
+#: admin/options.php:1314
+#, fuzzy
+msgid "Featured Image Alignment"
+msgstr "特色图像对齐"
+
+#: admin/options.php:1316
+#, fuzzy
+msgid "Left Top"
+msgstr "左上"
+
+#: admin/options.php:1316
+#, fuzzy
+msgid "Left Center"
+msgstr "左中"
+
+#: admin/options.php:1316
+#, fuzzy
+msgid "Left Bottom"
+msgstr "左下"
+
+#: admin/options.php:1316
+#, fuzzy
+msgid "Right Top"
+msgstr "右上"
+
+#: admin/options.php:1316
+#, fuzzy
+msgid "Right Center"
+msgstr "右中心"
+
+#: admin/options.php:1316
+#, fuzzy
+msgid "Right Bottom"
+msgstr "右下角"
+
+#: admin/options.php:1316
+#, fuzzy
+msgid "Center Top"
+msgstr "中心顶部"
+
+#: admin/options.php:1316
+#, fuzzy
+msgid "Center Center"
+msgstr "中心中心"
+
+#: admin/options.php:1316
+#, fuzzy
+msgid "Center Bottom"
+msgstr "中心底部"
+
+#: admin/options.php:1317
+#, fuzzy
+msgid "Thumbnail image alignment. Only applies to cropped featured images."
+msgstr "缩略图图像对齐。仅适用于裁剪的特色图像。"
+
+#: admin/options.php:1330
+#, fuzzy
+msgid "Featured Images in Header"
+msgstr "标题中的精选图像"
+
+#: admin/options.php:1333
+#, fuzzy, php-format
+msgid ""
+"Show featured image as header image for posts/pages that have a Featured "
+"Image set and if the image is at least 60% of the header image size."
+msgstr "显示具有特色的图像作为标题图像的帖子/页面，有一个特色图像集，如果图像是头图像大小的至少60%。"
+
+#: admin/options.php:1341
+#, fuzzy
+msgid "Display in Header"
+msgstr "显示在标题中"
+
+#: admin/options.php:1347
+#, fuzzy
+msgid "Display in Footer"
+msgstr "在脚部显示"
+
+#: admin/options.php:1353
+#, fuzzy
+msgid "Display in Left Sidebar"
+msgstr "显示在左侧栏"
+
+#: admin/options.php:1359
+#, fuzzy
+msgid "Display in Right Sidebar"
+msgstr "显示在右侧栏"
+
+#: admin/options.php:1360
+#, fuzzy, php-format
+msgid ""
+"Select where social icons should be visible in.<br><br><strong>Social Icons "
+"are defined using the <a href=\"%1$s\" target=\"_blank\">social icons "
+"menu</a></strong>. Read the <a href=\"%2$s\" target=\"_blank\">theme "
+"documentation</a> on how to create a social menu."
+msgstr ""
+"选择社交图标应可见的位置。<br><br><strong>社交图标使用<a href=\"%1$s\" target=\"_blank\">"
+"社交图标菜单进行</a>定义</strong>。阅读有关如何创建社交菜单<a href=\"%2$s\" target=\"_blank\">"
+"的主题文档</a>。"
+
+#: admin/options.php:1368
+#, fuzzy
+msgid "Custom Theme CSS"
+msgstr "自定义主题CS"
+
+#: admin/options.php:1369
+#, fuzzy
+msgid ""
+"Insert your custom theme CSS. Styling declarations made here will override "
+"the theme's if they are specific enough."
+msgstr "插入自定义主题CSS。此处所做的造型声明如果足够具体，将覆盖主题。"
+
+#: admin/options.php:1375
+#, fuzzy
+msgid ""
+"Since version 4.7 WordPress includes an Additional CSS field of its own. We "
+"recommend you switch to using that one for better options consistency."
+msgstr "由于版本 4.7 WordPress 包括自己的附加 CSS 字段。我们建议您切换到使用该选项以获得更好的选项一致性。"
+
+#: admin/options.php:1381
+#, fuzzy
+msgid "Masonry"
+msgstr "砌筑"
+
+#: admin/options.php:1384
+#, fuzzy
+msgid ""
+"Disable to troubleshoot compatibility with plugins that dynamically add "
+"content to post lists and change length."
+msgstr "禁用故障排除兼容性与插入器，动态添加内容到发布列表和更改长度。"
+
+#: admin/options.php:1389
+#, fuzzy
+msgid "JS Defer loading"
+msgstr "JS 延时加载"
+
+#: admin/options.php:1392
+#, fuzzy
+msgid ""
+"Disable to troubleshoot compatibility with JS scripts that appears to "
+"malfunction."
+msgstr "禁用故障排除与似乎出现故障的 JS 脚本的兼容性。"
+
+#: admin/options.php:1397
+#, fuzzy
+msgid "FitVids"
+msgstr "健身视频"
+
+#: admin/options.php:1400
+#, fuzzy
+msgid "Disable to troubleshoot embedded video resize issues."
+msgstr "禁用以排除嵌入式视频大小问题。"
+
+#: admin/options.php:1405
+#, fuzzy
+msgid "Autoscroll"
+msgstr "自动卷筒"
+
+#: admin/options.php:1413
+#, fuzzy
+msgid "Editor Styles"
+msgstr "编辑风格"
+
+#: admin/options.php:1416
+#, fuzzy
+msgid "Apply the theme's styles to the WordPress editor."
+msgstr "将主题的风格应用于WordPress编辑器。"
+
+#: admin/options.php:1546
+#, fuzzy
+msgid "Sidebar Left"
+msgstr "侧边栏左侧"
+
+#: admin/options.php:1553
+#, fuzzy
+msgid "Sidebar Right"
+msgstr "侧边栏右侧"
+
+#: admin/options.php:1560
+#, fuzzy
+msgid "Footer"
+msgstr "页脚"
+
+#: admin/options.php:1561
+#, fuzzy
+msgid ""
+"You can select how many widgets to show per row from Graphics &raquo; Layout."
+msgstr "您可以从图形»布局中选择每行显示多少小部件。"
+
+#: admin/options.php:1568
+#, fuzzy
+msgid "Content Before"
+msgstr "内容之前"
+
+#: admin/options.php:1575
+#, fuzzy
+msgid "Content After"
+msgstr "内容后"
+
+#: comments.php:21 includes/comments.php:97 includes/comments.php:100
+#, fuzzy, php-format
+msgid "One Comment"
+msgid_plural "%1$s Comments"
+msgstr[0] "一条评论"
+msgstr[1] ""
+
+#: comments.php:45
+#, fuzzy
+msgid "Comments are closed."
+msgstr "评论已关闭。"
+
+#: content/author-bio.php:14
+#, fuzzy
+msgid "Author:"
+msgstr "作者："
+
+#: content/author-bio.php:28
+#, fuzzy
+msgid "View all posts by "
+msgstr "查看所有帖子"
+
+#: content/content-notfound.php:10
+#, fuzzy
+msgid "Nothing Found"
+msgstr "没有发现任何内容"
+
+#: content/content-notfound.php:11
+#, fuzzy, php-format
+msgid "No search results for: <em>%s</em>"
+msgstr "没有搜索结果：<em>%s</em>"
+
+#: content/content-page.php:21 includes/loop.php:151
+#: templates/template-page-with-intro.php:24
+#, fuzzy
+msgid "Edit"
+msgstr "编辑"
+
+#: content/content-page.php:29 content/content.php:41 single.php:36
+#: templates/template-page-with-intro.php:30
+#, fuzzy
+msgid "Pages:"
+msgstr "页面："
+
+#: content/content-status.php:34
+#, fuzzy
+msgid "Continue reading <span class=\"meta-nav\">&rarr;</span>"
+msgstr "继续阅读 <span class=\"meta-nav\">→</span>"
+
+#: cryout/admin-functions.php:11 cryout/admin-functions.php:21
+#, fuzzy
+msgid ""
+"Your server does not support the needed functionality to manage theme "
+"settings."
+msgstr "您的服务器不支持管理主题设置所需的功能。"
+
+#: cryout/admin-functions.php:30
+msgid ""
+"Unable to load theme options. Try again or check that the saved options are "
+"valid."
+msgstr "无法加载主题选项。 请重试或检查保存的选项是否有效"
+
+#: cryout/admin-functions.php:33
+msgid ""
+"The supplied theme settings text appears invalid. Make sure you pasted it "
+"entirely and without errors."
+msgstr "提供的主题设置文本显示无效。 确保你完全粘贴，没有错误"
+
+#: cryout/admin-functions.php:35
+msgid ""
+"You did not enter any theme settings. Remember to paste saved theme settings."
+msgstr "您没有输入任何主题设置。 请记住粘贴已保存的主题背景设置。"
+
+#: cryout/admin-functions.php:55
+msgid "No update news."
+msgstr "没有更新"
+
+#: cryout/admin-functions.php:59
+msgid "Posted on"
+msgstr "发表于"
+
+#: cryout/admin-functions.php:60
+msgid "Read the full post"
+msgstr "阅读完整的帖子"
+
+#: cryout/back-compat.php:32 cryout/back-compat.php:42
+#: cryout/back-compat.php:55
+#, fuzzy, php-format
+msgid ""
+"%s requires at least WordPress version 4.1. You are running version %s. "
+"Please upgrade and try again."
+msgstr "%s至少需要WordPress版本4.1。您正在运行版本%s。请升级并重试。"
+
+#: cryout/tgmpa-class.php:327
+msgid "Install Required Plugins"
+msgstr "安装所需的插件"
+
+#: cryout/tgmpa-class.php:328
+msgid "Install Plugins"
+msgstr "安装插件"
+
+#: cryout/tgmpa-class.php:330 includes/tgmpa.php:55
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr "安装插件：%s"
+
+#: cryout/tgmpa-class.php:332 includes/tgmpa.php:57
+#, fuzzy, php-format
+msgid "Updating Plugin: %s"
+msgstr "更新插件：%"
+
+#: cryout/tgmpa-class.php:333 includes/tgmpa.php:58
+msgid "Something went wrong with the plugin API."
+msgstr "插件API出了问题。"
+
+#: cryout/tgmpa-class.php:336 includes/tgmpa.php:61
+#, fuzzy, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] "此主题需要以下插件：1$s。"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:342 includes/tgmpa.php:67
+#, fuzzy, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] "此主题建议以下插件：%1$s。"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:348
+#, fuzzy, php-format
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] "以下插件需要更新到其最新版本，以确保与此主题的最大兼容性：1$s。"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:354 includes/tgmpa.php:79
+#, fuzzy, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] "有一个更新可用于：%1$s。"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:360 includes/tgmpa.php:85
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] "以下所需插件当前处于非活动状态：%1$s。"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:366 includes/tgmpa.php:91
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] "以下建议的插件当前处于非活动状态：%1$s。"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:371 includes/tgmpa.php:96
+#, fuzzy
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] "开始安装插件"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:376 includes/tgmpa.php:101
+#, fuzzy
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] "开始升级插件"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:381 includes/tgmpa.php:106
+#, fuzzy
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] "开始激活插件"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:385
+msgid "Return to Required Plugins Installer"
+msgstr "返回到所需的插件安装程序"
+
+#: cryout/tgmpa-class.php:386 cryout/tgmpa-class.php:827
+#: cryout/tgmpa-class.php:2533 cryout/tgmpa-class.php:3580
+msgid "Return to the Dashboard"
+msgstr "返回信息中心"
+
+#: cryout/tgmpa-class.php:387 cryout/tgmpa-class.php:3159
+#: includes/tgmpa.php:111
+msgid "Plugin activated successfully."
+msgstr "插件成功激活。"
+
+#: cryout/tgmpa-class.php:388 cryout/tgmpa-class.php:2952
+#: includes/tgmpa.php:112
+#, fuzzy
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+"#-#-#-#-#  1extracted.pot (PACKAGE VERSION)  #-#-#-#-#\n"
+"#-#-#-#-#  2extracted.pot (PACKAGE VERSION)  #-#-#-#-#\n"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:390 includes/tgmpa.php:114
+#, fuzzy, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr "未采取任何行动。插件%1$s已经处于活动状态。"
+
+#: cryout/tgmpa-class.php:392 includes/tgmpa.php:116
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr "插件未激活。此主题需要更高的 %s 版本。请更新插件。"
+
+#: cryout/tgmpa-class.php:394 includes/tgmpa.php:118
+#, fuzzy, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr "所有插件都安装成功并激活。%1$s"
+
+#: cryout/tgmpa-class.php:395 includes/tgmpa.php:119
+#, fuzzy
+msgid "Dismiss this notice"
+msgstr "取消此通知"
+
+#: cryout/tgmpa-class.php:396 includes/tgmpa.php:120
+#, fuzzy
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr "需要或建议安装、更新或激活一个或多个插件。"
+
+#: cryout/tgmpa-class.php:397 includes/tgmpa.php:121
+#, fuzzy
+msgid "Please contact the administrator of this site for help."
+msgstr "请联系本网站的管理员寻求帮助。"
+
+#: cryout/tgmpa-class.php:522
+#, fuzzy
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr "此插件需要更新才能与主题兼容。"
+
+#: cryout/tgmpa-class.php:523
+msgid "Update Required"
+msgstr "需要更新"
+
+#: cryout/tgmpa-class.php:934
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr "远程插件包不包含所需的文件夹，重命名不工作。"
+
+#: cryout/tgmpa-class.php:934 cryout/tgmpa-class.php:937
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr "请联系插件提供商，并要求他们根据WordPress指南打包他们的插件。"
+
+#: cryout/tgmpa-class.php:937
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr "远程插件包由多个文件组成，但文件不打包在文件夹中"
+
+#: cryout/tgmpa-class.php:1121 cryout/tgmpa-class.php:2948
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr "and"
+
+#: cryout/tgmpa-class.php:1982
+#, php-format
+msgid "TGMPA v%s"
+msgstr "TGMPA v% s"
+
+#: cryout/tgmpa-class.php:2273
+msgid "Required"
+msgstr "需要"
+
+#: cryout/tgmpa-class.php:2276
+msgid "Recommended"
+msgstr "推荐"
+
+#: cryout/tgmpa-class.php:2292
+msgid "WordPress Repository"
+msgstr "WordPress存储库"
+
+#: cryout/tgmpa-class.php:2295
+msgid "External Source"
+msgstr "外部源"
+
+#: cryout/tgmpa-class.php:2298
+msgid "Pre-Packaged"
+msgstr "预先包装好的"
+
+#: cryout/tgmpa-class.php:2315
+msgid "Not Installed"
+msgstr "未安装"
+
+#: cryout/tgmpa-class.php:2319
+msgid "Installed But Not Activated"
+msgstr "已安装但未激活"
+
+#: cryout/tgmpa-class.php:2321
+msgid "Active"
+msgstr "活性"
+
+#: cryout/tgmpa-class.php:2327
+msgid "Required Update not Available"
+msgstr "需要更新不可用"
+
+#: cryout/tgmpa-class.php:2330
+msgid "Requires Update"
+msgstr "需要更新"
+
+#: cryout/tgmpa-class.php:2333
+msgid "Update recommended"
+msgstr "更新推荐"
+
+#: cryout/tgmpa-class.php:2342
+#, fuzzy, php-format
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr "%1$s，%2$s"
+
+#: cryout/tgmpa-class.php:2388
+#, fuzzy, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] "全部 <span class=\"count\">（百分比）</span>"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:2392
+#, fuzzy, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] "安装 <span class=\"count\">（%）</span>"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:2396
+#, fuzzy, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] "可用更新 <span class=\"count\">（%）</span>"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:2400
+#, fuzzy, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] "激活 <span class=\"count\">（%）</span>"
+msgstr[1] ""
+
+#: cryout/tgmpa-class.php:2482
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr "未知"
+
+#: cryout/tgmpa-class.php:2490
+msgid "Installed version:"
+msgstr "安装版本："
+
+#: cryout/tgmpa-class.php:2498
+msgid "Minimum required version:"
+msgstr "所需最低版本："
+
+#: cryout/tgmpa-class.php:2510
+msgid "Available version:"
+msgstr "可用版本："
+
+#: cryout/tgmpa-class.php:2533
+msgid "No plugins to install, update or activate."
+msgstr "无需安装，更新或激活插件"
+
+#: cryout/tgmpa-class.php:2547
+msgid "Plugin"
+msgstr "插件"
+
+#: cryout/tgmpa-class.php:2548
+msgid "Source"
+msgstr "资源"
+
+#: cryout/tgmpa-class.php:2549
+msgid "Type"
+msgstr "类型"
+
+#: cryout/tgmpa-class.php:2553
+msgid "Version"
+msgstr "版"
+
+#: cryout/tgmpa-class.php:2554
+msgid "Status"
+msgstr "状态"
+
+#: cryout/tgmpa-class.php:2603
+#, fuzzy, php-format
+msgid "Install %2$s"
+msgstr "安装%2$s"
+
+#: cryout/tgmpa-class.php:2608
+#, fuzzy, php-format
+msgid "Update %2$s"
+msgstr "更新%2$s"
+
+#: cryout/tgmpa-class.php:2614
+#, fuzzy, php-format
+msgid "Activate %2$s"
+msgstr "激活%2$s"
+
+#: cryout/tgmpa-class.php:2684
+msgid "Upgrade message from the plugin author:"
+msgstr "来自插件作者的升级消息："
+
+#: cryout/tgmpa-class.php:2717
+msgid "Install"
+msgstr "升级"
+
+#: cryout/tgmpa-class.php:2723
+msgid "Update"
+msgstr "安装"
+
+#: cryout/tgmpa-class.php:2726
+msgid "Activate"
+msgstr "启用"
+
+#: cryout/tgmpa-class.php:2757
+msgid "No plugins were selected to be installed. No action taken."
+msgstr "未选择要安装的插件。 未采取任何操作。"
+
+#: cryout/tgmpa-class.php:2759
+msgid "No plugins were selected to be updated. No action taken."
+msgstr "未选择要更新的插件。 未采取任何操作。"
+
+#: cryout/tgmpa-class.php:2800
+msgid "No plugins are available to be installed at this time."
+msgstr "目前没有可安装的插件。"
+
+#: cryout/tgmpa-class.php:2802
+msgid "No plugins are available to be updated at this time."
+msgstr "目前没有课更新的插件"
+
+#: cryout/tgmpa-class.php:2908
+msgid "No plugins were selected to be activated. No action taken."
+msgstr "未选择要激活的插件。 未采取任何操作。"
+
+#: cryout/tgmpa-class.php:2934
+msgid "No plugins are available to be activated at this time."
+msgstr "目前没有可用的插件可以激活"
+
+#: cryout/tgmpa-class.php:3158
+msgid "Plugin activation failed."
+msgstr "插件激活失败。"
+
+#: cryout/tgmpa-class.php:3498
+#, fuzzy, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr "更新插件 %1$s （%2$d/%3$d）"
+
+#: cryout/tgmpa-class.php:3501
+#, fuzzy, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr "安装 %1$s： <strong>%2$s</strong>时发生错误。"
+
+#: cryout/tgmpa-class.php:3503
+#, fuzzy, php-format
+msgid "The installation of %1$s failed."
+msgstr "安装 %1$s 失败。"
+
+#: cryout/tgmpa-class.php:3507
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr "安装和激活过程正在开始。 此过程可能需要一些时间在一些主机，所以请耐心等待。"
+
+#: cryout/tgmpa-class.php:3509
+#, fuzzy, php-format
+msgid "%1$s installed and activated successfully."
+msgstr "成功安装并激活了 %1$s。"
+
+#: cryout/tgmpa-class.php:3509 cryout/tgmpa-class.php:3517
+msgid "Show Details"
+msgstr "显示详细资料"
+
+#: cryout/tgmpa-class.php:3509 cryout/tgmpa-class.php:3517
+msgid "Hide Details"
+msgstr "隐藏细节"
+
+#: cryout/tgmpa-class.php:3510
+msgid "All installations and activations have been completed."
+msgstr "所有安装和激活都已完成。"
+
+#: cryout/tgmpa-class.php:3512
+#, fuzzy, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr "安装和激活插件 %1$s （%2$d/%3$d）"
+
+#: cryout/tgmpa-class.php:3515
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr "安装过程正在开始。 此过程可能需要一些时间在一些主机，所以请耐心等待。"
+
+#: cryout/tgmpa-class.php:3517
+#, php-format
+msgid "%1$s installed successfully."
+msgstr "成功安装%1$s。"
+
+#: cryout/tgmpa-class.php:3518
+msgid "All installations have been completed."
+msgstr "所有安装已完成。"
+
+#: cryout/tgmpa-class.php:3520
+#, fuzzy, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr "安装插件 %1$s （%2$d/%3$d）"
+
+#: image.php:27
+msgctxt "Used before full size attachment link."
+msgid "Full size"
+msgstr "全尺寸"
+
+#: image.php:31
+msgid "pixels"
+msgstr "像素"
+
+#: image.php:38
+msgid "Published in"
+msgstr "出版于"
+
+#: image.php:65
+msgid "Previous image"
+msgstr "上一张图"
+
+#: image.php:66
+msgid "Next image"
+msgstr "下一张图"
+
+#: includes/comments.php:25
+msgid "Pingback: "
+msgstr "Pingback："
+
+#: includes/comments.php:25 includes/comments.php:55
+msgid "(Edit)"
+msgstr "（编辑）"
+
+#: includes/comments.php:47
+#, fuzzy
+msgid "at"
+msgstr "在"
+
+#: includes/comments.php:50
+#, php-format
+msgctxt "%s = human-readable time difference"
+msgid "%s ago"
+msgstr "%s前"
+
+#: includes/comments.php:61
+msgid "Your comment is awaiting moderation."
+msgstr "您的评论正在等待审核。"
+
+#: includes/comments.php:72
+msgid "Reply"
+msgstr "回复"
+
+#: includes/comments.php:95
+msgid "Leave a comment"
+msgstr "发表评论"
+
+#: includes/comments.php:129
+msgid "Name"
+msgstr "Name"
+
+#: includes/comments.php:130
+msgid "Name*"
+msgstr "Name"
+
+#: includes/comments.php:133
+msgid "Email"
+msgstr "Email*"
+
+#: includes/comments.php:134
+msgid "Email*"
+msgstr "Email"
+
+#: includes/comments.php:137 includes/comments.php:138
+msgid "Website"
+msgstr "网站"
+
+#: includes/comments.php:148 includes/comments.php:149
+msgctxt "noun"
+msgid "Comment"
+msgstr "评论"
+
+#: includes/core.php:155
+msgid "Powered by"
+msgstr "Powered by"
+
+#: includes/core.php:158
+#, fuzzy
+msgid "Semantic Personal Publishing Platform"
+msgstr "语义个人出版平台"
+
+#: includes/core.php:249
+#, fuzzy
+msgid "Home"
+msgstr "家"
+
+#: includes/core.php:250
+msgid "Archive for category"
+msgstr "类别存档"
+
+#: includes/core.php:251
+msgid "Search results for"
+msgstr "搜寻结果"
+
+#: includes/core.php:252
+msgid "Posts tagged"
+msgstr "文章标签"
+
+#: includes/core.php:253
+msgid "Articles posted by"
+msgstr "发布的文章"
+
+#: includes/core.php:255
+msgid "Post format"
+msgstr "发布格式"
+
+#: includes/core.php:256
+msgid "Page"
+msgstr "页面"
+
+#: includes/loop.php:77
+msgid "Categories"
+msgstr "Categories"
+
+#: includes/loop.php:95
+#, fuzzy
+msgid "By"
+msgstr "由"
+
+#: includes/loop.php:101
+#, php-format
+msgid "View all posts by %s"
+msgstr "按%s查看所有帖子"
+
+#: includes/loop.php:125
+msgid "Date"
+msgstr "日期"
+
+#: includes/loop.php:138
+msgid "Tagged"
+msgstr "标签"
+
+#: includes/loop.php:206
+msgid "Older posts"
+msgstr "旧帖子"
+
+#: includes/loop.php:210
+msgid "Newer posts"
+msgstr "较新的帖子"
+
+#: includes/meta.php:18
+msgid "Static Page Layout"
+msgstr "静态页面布局"
+
+#: includes/meta.php:40
+msgid "Default Theme Layout"
+msgstr "默认主题布局"
+
+#: includes/setup.php:56
+msgid "Primary Navigation"
+msgstr "主导航"
+
+#: includes/setup.php:57 sidebar-left.php:17
+msgid "Left Sidebar"
+msgstr "左侧栏"
+
+#: includes/setup.php:58
+msgid "Footer Navigation"
+msgstr "页脚导航"
+
+#: includes/setup.php:93
+msgid "Rainy"
+msgstr "多雨"
+
+#: includes/setup.php:99
+msgid "Droplets"
+msgstr "水滴"
+
+#: includes/setup.php:105
+msgid "Underwater"
+msgstr "水下"
+
+#: includes/setup.php:111
+msgid "Waterfall"
+msgstr "瀑布"
+
+#: includes/setup.php:117
+msgid "Window"
+msgstr "窗口"
+
+#: includes/setup.php:165
+msgid "Skip to content"
+msgstr "跳到内容"
+
+#: includes/tgmpa.php:52
+msgid "Fluida Suggested Plugins"
+msgstr "建议的插件"
+
+#: includes/tgmpa.php:53
+msgid "Fluida Addons"
+msgstr "Fluida插件"
+
+#: includes/tgmpa.php:73
+#, php-format
+msgid ""
+"The following plugin should be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins should be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] "以下插件应更新到其最新版本，以确保与此主题的最大兼容性：%1$s。"
+msgstr[1] ""
+
+#: includes/tgmpa.php:110
+msgid "Return to Suggested Plugins Installer"
+msgstr "返回到建议的插件安装程序"
+
+#: search.php:18
+#, php-format
+msgid "Search Results for: %s"
+msgstr "搜索结果：%s"
+
+#: searchform.php:11
+msgid "Search for:"
+msgstr "寻找："
+
+#: searchform.php:12 searchform.php:14
+msgid "Search"
+msgstr "搜索"
+
+#: sidebar-left.php:20
+#, fuzzy, php-format
+msgid ""
+"You currently have no widgets set in the left sidebar. You can add widgets "
+"via the <a href=\"%s\" target=\"_blank\">Dashboard</a>."
+msgstr "您目前在左侧栏没有设置小部件。您可以通过 <a href=\"%s\" target=\"_blank\">仪表板</a>添加小部件。"
+
+#: sidebar-left.php:21
+#, fuzzy, php-format
+msgid ""
+"To hide this sidebar, switch to a different Layout via the <a href=\"%s\" "
+"target=\"_blank\">Theme Customizations</a>."
+msgstr "要隐藏此侧边栏，只需通过 <a href=\"%s\" target=\"_blank\">主题自定义</a>切换到不同的布局。"
+
+#: sidebar-right.php:17
+msgid "Right Sidebar"
+msgstr "右侧边栏"
+
+#: sidebar-right.php:20
+#, fuzzy, php-format
+msgid ""
+"You currently have no widgets set in the right sidebar. You can add widgets "
+"via the <a href=\"%s\">Dashboard</a>."
+msgstr "您目前没有在右侧栏设置小部件。您可以通过 <a href=\"%s\">仪表板</a>添加小部件。"
+
+#: sidebar-right.php:21
+#, php-format
+msgid ""
+"To hide this sidebar, switch to a different Layout via the <a href=\"%s\">"
+"Theme Customizations</a>."
+msgstr "要隐藏此侧栏，请通过<a href=\"%s\">主题自定义</a>切换到其他版式。"
+
+#. Theme Name of the plugin/theme
+#, fuzzy
+msgid "Fluida"
+msgstr "流体"
+
+#. Theme URI of the plugin/theme
+#, fuzzy
+msgid "http://www.cryoutcreations.eu/wordpress-themes/fluida"
+msgstr "http://www.cryoutcreations.eu/wordpress-themes/fluida"
+
+#. Author of the plugin/theme
+#, fuzzy
+msgid "Cryout Creations"
+msgstr "哭出创建"
+
+#. Author URI of the plugin/theme
+#, fuzzy
+msgid "http://www.cryoutcreations.eu"
+msgstr "http://www.cryoutcreations.eu"
